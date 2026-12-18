@@ -21,7 +21,7 @@ Focus timer, Duolingo-style streaks, a schedule, and strict blocking of the apps
 - **Streaks.** Hit your daily focus goal to keep your flame going. Streak freezes save a missed day.
 - **Schedule.** Plan tasks on a calendar, then "clock in" and Prodo walks you through them.
 - **Blocking.** Pick apps (games, Discord...) and websites (YouTube, Reddit...) to block. Time on them is *earned*: by default 2 hours of focus earns 1 hour of free time. Sites you need for work can be "short visits only".
-- **Friends.** Swap friend codes and see each other's streaks and who's working right now.
+- **Friends.** Make a free Prodo account (it also keeps one streak across all your computers), swap friend codes and see each other's streaks and who's working right now.
 - **Updates.** Prodo tells you when a new version is out here.
 
 ## ⚠️ Before you install: Prodo is strict on purpose
