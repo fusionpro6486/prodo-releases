@@ -28,6 +28,12 @@ Focus timer, Duolingo-style streaks, a schedule, and strict blocking of the apps
 
 Once something is blocked, removing it from the block list, loosening a setting or uninstalling Prodo takes a **24 hour wait**. That's what stops you from giving in. Making things stricter is always instant. To uninstall, open Prodo > Settings > *Ask to uninstall* and wait 24 hours.
 
+Locked yourself out of something important? The **panic button** at the bottom of the Blocking page unblocks everything straight away. You get two presses per computer, ever.
+
+**Don't install Prodo on a computer managed by your work or school.** Prodo changes browser settings to make blocking work, and can overwrite rules they've set.
+
+**On Linux, Prodo closes off Firefox** and other browsers it can't manage while you have any website on your lists. Use Chrome, Chromium, Brave, Edge or Vivaldi. On Windows, Firefox works normally.
+
 ## Install on Windows 10 or 11
 
 1. [Download **Prodo-Setup-Windows.exe**](https://github.com/fusionpro6486/prodo-releases/releases/latest/download/Prodo-Setup-Windows.exe) and double-click it.
@@ -63,7 +69,13 @@ Prodo starts quietly whenever you sign in; its little camera icon sits by the cl
 
 When a new version is out, Prodo shows a banner and a notification. Press **Download**, then install the new file exactly like the first time, over the old one. Your streak, schedule and settings stay.
 
+## Your privacy
+
+Without an account, everything stays on your computer. With one, Prodo saves your email address, computer name, focus history, streak, schedule and friends list online with Google Firebase. Friends who have your code can see your streak, focus time and the name of the task you're working on. Your blocked apps and websites are never sent.
+
+See the full list, or delete your account and everything saved for it, at the bottom of the Friends page.
+
 ## Works best with
 
-- **Browsers:** Chrome, Chromium, Brave, Edge and Vivaldi get Prodo's helper, which moves a tab to Prodo's page the moment a short visit ends. Firefox works too, without the helper.
+- **Browsers:** Chrome, Chromium, Brave, Edge and Vivaldi get Prodo's helper, which moves a tab to Prodo's page the moment a short visit ends. Firefox works on Windows without the helper; on Linux it is closed off while any website is on your lists.
 - **Linux desktops:** made and tested on GNOME (Ubuntu's default).
